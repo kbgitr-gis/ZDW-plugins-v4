@@ -1,3 +1,75 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <plugins>
+  <pyqgis_plugin name="KBGiTR - Lokalizator działek ZDW" version="4.2.02">
+    <description>Wyszukiwanie działek z filtrami TERYT, zoom do obiektu.</description>
+    <about>Wtyczka lokalizująca działki w warstwach QGIS z obsługą słownika TERYT.</about>
+    <version>4.2.02</version>
+    <qgis_minimum_version>3.44.11</qgis_minimum_version>
+    <qgis_maximum_version>4.4.0</qgis_maximum_version>
+    <file_name>Lokalizator_ZDW.4.2.02.zip</file_name>
+    <download_url>https://kbgitr-gis.github.io/ZDW-plugins-v4/plugins/Lokalizator_ZDW.4.2.02.zip</download_url>
+    <author_name>Tomasz Kamiński</author_name>
+    <category>Plugins</category>
+    <homepage />
+    <tracker />
+    <repository />
+    <tags />
+    <changelog />
+    <experimental>False</experimental>
+    <deprecated>False</deprecated>
+  </pyqgis_plugin>
+  <pyqgis_plugin name="KBGiTR – Archiwum ZDW" version="4.2.11">
+    <description>Filtracja materiałów archiwum ZDW + szybkie otwieranie załączników z tabeli atrybutów warstwy 'index'</description>
+    <about>Plugin umożliwia filtrowanie warstwy 'index' po NumerDrogi/Powiat/Gmina/Obreb i otwieranie załączników na podstawie pola Lokalizacja.</about>
+    <version>4.2.11</version>
+    <qgis_minimum_version>3.44.11</qgis_minimum_version>
+    <qgis_maximum_version>4.4.0</qgis_maximum_version>
+    <file_name>ArchiwumZDW.4.2.11.zip</file_name>
+    <download_url>https://kbgitr-gis.github.io/ZDW-plugins-v4/plugins/ArchiwumZDW.4.2.11.zip</download_url>
+    <author_name>kod:v2 Tomasz Kamiński, kod:v1 Piotr Bożek</author_name>
+    <category>GIS</category>
+    <homepage />
+    <tracker />
+    <repository />
+    <tags />
+    <changelog />
+    <experimental>False</experimental>
+    <deprecated>False</deprecated>
+  </pyqgis_plugin>
+  <pyqgis_plugin name="KBGiTR - Zjazdy ZDW" version="4.2.10">
+    <description>Narzędzie do nadzorowania Zjazdów dla ZDW</description>
+    <about>Plugin do zarządzania decyzjami i zjazdami w PostGIS</about>
+    <version>4.2.10</version>
+    <qgis_minimum_version>3.44.11</qgis_minimum_version>
+    <qgis_maximum_version>4.4.0</qgis_maximum_version>
+    <file_name>Zjazd_v2.4.2.10.zip</file_name>
+    <download_url>https://kbgitr-gis.github.io/ZDW-plugins-v4/plugins/Zjazd_v2.4.2.10.zip</download_url>
+    <author_name>kod: Tomasz Kamiński, zaprojektował: Rafał Woźniak, Piotr Bożek</author_name>
+    <category>Database</category>
+    <homepage />
+    <tracker />
+    <repository />
+    <tags />
+    <changelog />
+    <experimental>False</experimental>
+    <deprecated>False</deprecated>
+  </pyqgis_plugin>
+  <pyqgis_plugin name="KBGiTR - Trasy Rowerowe ZDW" version="4.0.2.3">
+    <description>Rysowanie, edycja, ewidencja i prezentacja tras rowerowych</description>
+    <about>Panel roboczy tras rowerowych z GeoStreet i bezpośrednim eksportem do Google Earth Pro.</about>
+    <version>4.0.2.3</version>
+    <qgis_minimum_version>3.44.11</qgis_minimum_version>
+    <qgis_maximum_version>4.4.0</qgis_maximum_version>
+    <file_name>TrasyRowerowe.4.0.2.3.zip</file_name>
+    <download_url>https://kbgitr-gis.github.io/ZDW-plugins-v4/plugins/TrasyRowerowe.4.0.2.3.zip</download_url>
+    <author_name>Tomasz Kamiński</author_name>
+    <category>Vector</category>
+    <homepage />
+    <tracker />
+    <repository />
+    <tags />
+    <changelog />
+    <experimental>False</experimental>
+    <deprecated>False</deprecated>
+  </pyqgis_plugin>
 </plugins>
